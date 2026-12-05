@@ -4,17 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TEMPLARFELIX LTDA</title>
-<meta name="description" content="TEMPLARFELIX LTDA: desenvolvimento de software, infraestrutura cloud e aplicativos.">
+<meta name="description" content="TEMPLARFELIX LTDA: desenvolvimento de software, infraestrutura cloud e aplicativos. Fundada por Fernando Luís da Silva.">
 <style>
-  :root { color-scheme: light dark; }
+  :root { color-scheme: light dark; --muted: rgba(127,127,127,.85); --line: rgba(127,127,127,.3); }
   body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; }
-  main { max-width: 720px; margin: 0 auto; padding: 64px 24px; }
-  h1 { font-size: 2rem; letter-spacing: .02em; margin: 0 0 4px; }
-  .tag { opacity: .7; margin: 0 0 40px; }
-  h2 { font-size: 1.1rem; margin: 32px 0 8px; }
+  main { max-width: 760px; margin: 0 auto; padding: 64px 24px; }
+  h1 { font-size: 2.2rem; letter-spacing: .02em; margin: 0 0 4px; }
+  .tag { color: var(--muted); margin: 0 0 40px; font-size: 1.1rem; }
+  h2 { font-size: 1.2rem; margin: 40px 0 8px; }
+  h3 { font-size: 1rem; margin: 20px 0 4px; }
   ul { padding-left: 20px; }
-  hr { border: 0; border-top: 1px solid rgba(127,127,127,.3); margin: 48px 0 24px; }
-  footer { font-size: .9rem; opacity: .7; }
+  li { margin: 4px 0; }
+  .links a { display: inline-block; margin-right: 18px; }
+  .stack { color: var(--muted); }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0 24px; }
+  footer { font-size: .9rem; color: var(--muted); }
   a { color: inherit; }
 </style>
 </head>
@@ -25,20 +29,40 @@
 
   <h2>O que fazemos</h2>
   <ul>
-    <li>Desenvolvimento de sistemas backend em Go e arquitetura de software</li>
-    <li>Infraestrutura cloud (AWS e GCP), Kubernetes e GitOps</li>
-    <li>Aplicativos móveis, como o Zeloo, para cuidar da vida do seu pet</li>
+    <li>Sistemas backend em Go e arquitetura de software para produtos de alto volume</li>
+    <li>Plataformas cloud-native: Kubernetes, GitOps com ArgoCD, service mesh e observabilidade</li>
+    <li>Infraestrutura em AWS e GCP, com foco em custo, desempenho e confiabilidade</li>
+    <li>Aplicativos próprios, como o Zeloo, para cuidar da vida do seu pet</li>
+  </ul>
+
+  <h2>Fundador</h2>
+  <p><strong>Fernando Luís da Silva</strong>, engenheiro de software e arquiteto de sistemas com cerca de 15 anos de experiência, saindo de Java e ERP para Go, plataformas cloud-native e infraestrutura para fintechs.</p>
+  <h3>Destaques</h3>
+  <ul>
+    <li>Liderou a reescrita do ledger (sistema de registro) de uma plataforma de core banking para mais de 60.000 transações por segundo, sem erros de integridade</li>
+    <li>Criou o template padrão de projetos Go da empresa, com OpenTelemetry, circuit breakers e clean architecture</li>
+    <li>Levou a adoção de ArgoCD e Argo Rollouts com o modelo AppOfApps, reduzindo problemas de deploy em cerca de 30%</li>
+    <li>Rearquitetou o encoding de vídeo em GPUs NVIDIA L4 no EKS com Karpenter e 100% Spot: 12 vezes mais rápido e 70% mais barato, caso publicado pela AWS</li>
+    <li>Contribuidor open source do Argo Project (ArgoCD e Argo Rollouts) desde 2021</li>
+  </ul>
+  <p class="stack">Go · Kubernetes · AWS · GCP · Kafka · ArgoCD · Istio · OpenTelemetry · Terraform · PostgreSQL</p>
+
+  <h2>Open source</h2>
+  <ul>
+    <li><a href="https://github.com/templarfelix/hwinfo-mcp">hwinfo-mcp</a>: servidor MCP em Go que expõe os sensores do HWiNFO (temperaturas, energia, ventoinhas)</li>
+    <li><a href="https://github.com/templarfelix/gameserver-operator">gameserver-operator</a>: operador Kubernetes para rodar servidores de jogos com LinuxGSM</li>
+    <li>Contribuições ao <a href="https://github.com/argoproj">Argo Project</a></li>
   </ul>
 
   <h2>What we do</h2>
-  <ul>
-    <li>Backend software development in Go and software architecture</li>
-    <li>Cloud infrastructure (AWS and GCP), Kubernetes and GitOps</li>
-    <li>Mobile apps, such as Zeloo, a companion app for pet care</li>
-  </ul>
+  <p>TEMPLARFELIX LTDA is a Brazilian software company founded by Fernando Luís da Silva. We build backend systems in Go, cloud-native platforms on Kubernetes with GitOps, AWS and GCP infrastructure, and our own mobile apps, such as Zeloo, a companion app for pet care.</p>
 
   <h2>Contato / Contact</h2>
-  <p><a href="mailto:contato@templarfelix.com">contato@templarfelix.com</a></p>
+  <p class="links">
+    <a href="mailto:contato@templarfelix.com">contato@templarfelix.com</a>
+    <a href="https://github.com/templarfelix">GitHub</a>
+    <a href="https://www.linkedin.com/in/templarfelix">LinkedIn</a>
+  </p>
 
   <hr>
   <footer>© 2026 TEMPLARFELIX LTDA. Brasil.</footer>
